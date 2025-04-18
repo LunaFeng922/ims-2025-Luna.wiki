@@ -1,7 +1,7 @@
 # **What's the weather like today?**
-🪄**Basic Idea**
+## 🪄**Basic Idea**
 
-**Sketch 1**: [Music Hand](https://editor.p5js.org/Zichen_Feng/sketches/9NYdX76Ga) ([Melody Scene](https://editor.p5js.org/Zichen_Feng/sketches/NYC7H3R9j))
+### **Sketch 1**: [Music Hand](https://editor.p5js.org/Zichen_Feng/sketches/9NYdX76Ga) ([Melody Scene](https://editor.p5js.org/Zichen_Feng/sketches/NYC7H3R9j))
 * Inside circle
 > Real-time image of the outside world
 
@@ -14,7 +14,7 @@
 
 > Filter - dim
 
-**Sketch 2**: [FM 92.2](https://editor.p5js.org/Zichen_Feng/sketches/DL2VqXhCP)
+### **Sketch 2**: [FM 92.2](https://editor.p5js.org/Zichen_Feng/sketches/DL2VqXhCP)
 * Pitch
 > Determined by the temperature - High-pitch - hot
 * Filter
@@ -30,13 +30,13 @@
 * Speech (???)
 > Real-time caption (???)
 
-😊**Progress**
+## 😊**Progress**
 
-🤲**Plans**
+## 🤲**Plans**
 * Finalize the idea
 * Test weather API
 * Merging code together
 
-🥲**Problems**
+## 🥲**Problems**
 * Weather/temperature detection
 * Scene within the circle
