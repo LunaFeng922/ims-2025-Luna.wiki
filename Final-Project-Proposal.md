@@ -1,5 +1,6 @@
 # **What's the weather like today?**
 **Basic Idea**
+
 Sketch 1: [Music Hand](https://editor.p5js.org/Zichen_Feng/sketches/9NYdX76Ga) ([Melody Scene](https://editor.p5js.org/Zichen_Feng/sketches/NYC7H3R9j))
 * Inside circle
 > Real-time image of the outside world
