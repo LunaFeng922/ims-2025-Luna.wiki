@@ -1,8 +1,8 @@
 Basic Idea
-* Melody Scene today
-* * Music Hand (Melody Scene)
-* * * Inside circle
-* * * * Real-time image of the outside world
+> Melody Scene today
+Music Hand (Melody Scene)
+Inside circle
+Real-time image of the outside world
 With the filter-p5 video kit
 Drawing-like
 Outside circle
