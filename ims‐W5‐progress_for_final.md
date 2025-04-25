@@ -18,6 +18,6 @@
 
 4. Choose a picture for the city (upload?) -mosalon/real-time image (?) not sure if I can have full access to that - and how to just show the picture just within the circle - The style of the picture - Aesthetic part;
 
-5:weather (rain/clear/snow/haze...) - visual filter/effects
+5. weather (rain/clear/snow/haze...) - visual filter/effects
 
 **## [Demo Pic](https://drive.google.com/file/d/1PNRBHJnCnu7QljcMvrQZqBaTHN1RgQOC/view)**
