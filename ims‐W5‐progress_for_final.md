@@ -1,7 +1,5 @@
 **## [Link to the Sketch](https://editor.p5js.org/Zichen_Feng/sketches/L5zuqJT8L)**
 
-**## [Webpage](http://lunafeng922.github.io/ims-2025-Luna/ims-W3-luna/index.html?bgColor=255, 255, 200, 50&leftColor=80, 255, 100, 50&rightColor=255, 0, 100, 50&scale=1&city=London)**
-
 **## Progress:**
 
 1. Can choose the City in the URL;
