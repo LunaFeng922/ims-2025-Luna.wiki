@@ -16,7 +16,7 @@
 
 3. Pentatonic Choice - Change them with a question/selector - how you feel about the city - mosalon; 
 
-4. Choose a picture for the city (upload?) -mosalon/real-time image (?) not sure if I can have full access to that - and how to just show the picture just within the circle - The style of the picture - Aesthetic part - contain the city number - [show the city within the circle](https://jht9629-nyu.github.io/ims-2025-jht-nyu/wk02/portals_by_oliviaemlee_v0/);
+4. Choose a picture for the city (upload?) -mosalon/real-time image (?) not sure if I can have full access to that - and how to just show the picture just within the circle - The style of the picture - Aesthetic part - constrain the city number - [show the city within the circle](https://jht9629-nyu.github.io/ims-2025-jht-nyu/wk02/portals_by_oliviaemlee_v0/);
 
 5. weather (rain/clear/snow/haze...) - visual filter/effects
 
