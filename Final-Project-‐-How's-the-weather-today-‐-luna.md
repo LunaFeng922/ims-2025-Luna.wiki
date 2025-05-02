@@ -15,3 +15,5 @@
 //shortcut: f/F-full screen & n-shift city
 
 //interaction: hands: Distance - volume; Pos of y - Which note to trigger in pentatonic; pos of x - left & right panning;
+
+//tone.js, graphic, weather API use, ml5...
